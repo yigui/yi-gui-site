@@ -108,7 +108,21 @@ h1 em { color: var(--warm); font-style: normal; }
 .cv-content { min-width: 0; }
 .cv-block { scroll-margin-top: 24px; padding: 72px 0; border-bottom: 1px solid var(--line); }
 .cv-block > h3 { margin-bottom: 40px; color: var(--blue); font-family: "Source Serif 4", Georgia, serif; font-size: 2.25rem; font-weight: 500; letter-spacing: -0.03em; }
-.highlight-list { display: grid; gap: 18px; margin: 0; padding-left: 1.25rem; font-size: 1.05rem; }
+.highlight-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; background: var(--line); border: 1px solid var(--line); }
+.highlight-card { display: flex; flex-direction: column; min-height: 310px; padding: 32px; background: var(--paper); }
+.highlight-card-patent { border-top: 5px solid var(--warm); background: #fbf3ed; }
+.highlight-card-software { border-top: 5px solid var(--blue); background: #edf5f1; }
+.highlight-kicker { margin: 0 0 18px; color: var(--blue); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+.highlight-card-patent .highlight-kicker { color: #a4512e; }
+.highlight-card h4, .highlight-foundation h4 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.55rem; font-weight: 600; letter-spacing: -0.025em; }
+.highlight-card > p:not(.highlight-kicker) { margin: 20px 0 24px; color: #35414c; }
+.highlight-link { display: inline-flex; align-items: center; align-self: flex-start; margin-top: auto; color: var(--blue); font-size: 0.8rem; font-weight: 700; }
+.highlight-link::after { content: "→"; margin-left: 8px; transition: transform 160ms ease; }
+.highlight-link:hover { color: var(--warm); }
+.highlight-link:hover::after { transform: translateX(3px); }
+.highlight-foundation { display: grid; grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.3fr); gap: 42px; align-items: center; margin-top: 18px; padding: 28px 32px; color: var(--white); background: var(--blue-deep); }
+.highlight-foundation .highlight-kicker { margin-bottom: 10px; color: var(--mint); }
+.highlight-foundation p { margin: 0; color: #dbe8ea; }
 .cv-entry + .cv-entry { margin-top: 46px; }
 .cv-entry-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: start; margin-bottom: 16px; }
 .cv-entry-heading h4 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.45rem; font-weight: 600; letter-spacing: -0.02em; }
@@ -173,6 +187,9 @@ h1 em { color: var(--warm); font-style: normal; }
   .about-mark { margin-top: 4px; }
   .cv-intro { grid-template-columns: 1fr; gap: 34px; padding-bottom: 48px; }
   .cv-block { padding: 56px 0; }
+  .highlight-grid { grid-template-columns: 1fr; }
+  .highlight-card { min-height: auto; }
+  .highlight-foundation { grid-template-columns: 1fr; gap: 20px; }
   .cv-entry-heading { grid-template-columns: 1fr; gap: 4px; }
   .cv-entry-heading .cv-date { white-space: normal; }
   .skills-grid { grid-template-columns: 1fr; }
@@ -190,4 +207,9 @@ h1 em { color: var(--warm); font-style: normal; }
   .cv-intro h2 { font-size: 28pt; }
   .cv-layout { display: block; }
   .cv-block { padding: 22px 0; break-inside: avoid; }
+  .highlight-grid { display: block; border: 0; }
+  .highlight-card, .highlight-foundation { min-height: 0; margin: 0 0 12px; padding: 16px 0; color: var(--ink); background: transparent; border-top: 1px solid var(--line); }
+  .highlight-foundation { display: block; }
+  .highlight-foundation p { color: var(--ink); }
+  .highlight-link { display: none; }
 }
