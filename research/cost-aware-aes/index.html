@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A visual research summary of Yi Gui's Cost-Aware Measurement Design framework for defensible automated essay scoring." />
+    <title>Cost-Aware Measurement Design | Yi Gui</title>
+    <link rel="canonical" href="https://yi-gui.org/research/cost-aware-aes/" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Yi Gui" />
+    <meta property="og:title" content="From Efficiency to Sufficiency" />
+    <meta property="og:description" content="A four-layer framework for comparing the cost of automated scoring designs without separating efficiency from measurement quality." />
+    <meta property="og:url" content="https://yi-gui.org/research/cost-aware-aes/" />
+    <meta property="og:image" content="https://yi-gui.org/yi-gui-professional-headshot.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../../#top" aria-label="Yi Gui home"><span class="wordmark-mark" aria-hidden="true">YG</span><span>Yi Gui</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="../../#research">Research</a><a href="../../#publications">Publications</a><a href="../../#software">Software</a><a href="../../cv/">CV</a><a href="../../#contact">Contact</a>
+      </nav>
+      <a class="header-link" href="mailto:yi_gui@outlook.com">Email</a>
+    </header>
+
+    <main id="main-content">
+      <section class="project-hero section-shell" aria-labelledby="project-title">
+        <p class="eyebrow">Research project · Conceptual preprint · 2026</p>
+        <h1 id="project-title">From Efficiency to Sufficiency</h1>
+        <p class="project-deck">The Cost-Aware Measurement Design framework treats cost as a property of a defensible scoring design—not as a reason to relax validity, reliability, fairness, or operational requirements.</p>
+        <div class="project-meta"><span>Yi Gui</span><span>Automated essay scoring</span><span>arXiv:2610.19287</span></div>
+        <div class="project-actions">
+          <a class="button button-primary" href="https://arxiv.org/abs/2610.19287" target="_blank" rel="noreferrer">Read the preprint</a>
+          <a class="text-link" href="../../#publications">Back to selected work</a>
+        </div>
+      </section>
+
+      <section class="project-takeaway" aria-labelledby="takeaway-title">
+        <div class="section-shell project-takeaway-grid">
+          <p class="eyebrow" id="takeaway-title">Core claim</p>
+          <blockquote>Cost per inference is not the same as cost per defensible score. Efficiency comparisons become meaningful only after the candidate designs satisfy declared measurement requirements.</blockquote>
+        </div>
+      </section>
+
+      <div class="section-shell project-layout">
+        <article class="project-copy">
+          <section aria-labelledby="question-title">
+            <p class="eyebrow">The problem</p>
+            <h2 id="question-title">What does “less expensive” actually mean?</h2>
+            <p>Automated scoring studies often report model accuracy, compute, or latency as separate outcomes. That makes it difficult to compare systems whose apparent savings depend on different volumes, review rules, infrastructure, or measurement standards. The framework asks a stricter question: among designs that are good enough for the intended use, which one delivers defensible scores with the least total burden?</p>
+          </section>
+
+          <section aria-labelledby="figure-title">
+            <p class="eyebrow">Key figure</p>
+            <h2 id="figure-title">Four cumulative layers connect operations to decisions.</h2>
+            <figure class="research-figure">
+              <p class="figure-label">Cost-Aware Measurement Design framework</p>
+              <div class="framework-flow" role="img" aria-label="Four steps: meter resources, allocate costs, calculate unit economics, then choose among designs that meet quality thresholds">
+                <div class="framework-step"><span>01</span><h3>Meter</h3><p>Observe volume, compute, latency, review share, and workflow burden.</p></div>
+                <div class="framework-step"><span>02</span><h3>Allocate</h3><p>Separate fixed and variable, direct and shared, and reserved resources.</p></div>
+                <div class="framework-step"><span>03</span><h3>Normalize</h3><p>Express total burden in a decision-relevant unit at a declared scale.</p></div>
+                <div class="framework-step"><span>04</span><h3>Decide</h3><p>Compare only designs that meet validity, reliability, fairness, and operational thresholds.</p></div>
+              </div>
+              <div class="formula-card">
+                <strong>CPDS(d, N) = E[C<sub>total</sub>(d, N)] ÷ E[S(d, N)]</strong>
+                <span>Expected total cost divided by expected defensible scores for design d at scoring volume N.</span>
+              </div>
+              <figcaption>Web-native summary of the paper’s four-layer framework. CPDS is a function of scoring volume and operating conditions; it is not a single transferable number.</figcaption>
+            </figure>
+          </section>
+
+          <section aria-labelledby="conclusions-title">
+            <p class="eyebrow">What follows</p>
+            <h2 id="conclusions-title">The least costly design is not automatically the best design.</h2>
+            <ul class="conclusion-list">
+              <li>Define the intended score use and minimum quality thresholds before comparing costs.</li>
+              <li>Count the full operating system—including human review and shared infrastructure—not only model calls.</li>
+              <li>Report the scoring volume and deployment regime because unit economics change with scale.</li>
+              <li>Select the least costly <em>sufficient</em> design, rather than the cheapest design in the abstract.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="boundary-title">
+            <p class="eyebrow">Evidence boundary</p>
+            <h2 id="boundary-title">A decision framework, not an empirical benchmark.</h2>
+            <p>This paper develops a conceptual accounting and decision framework. It does not claim that one specific automated scoring architecture is universally cheaper or more valid. The framework is designed to make future comparisons explicit, auditable, and tied to the intended measurement use.</p>
+          </section>
+        </article>
+
+        <aside class="project-aside" aria-labelledby="facts-title">
+          <h2 id="facts-title">Project at a glance</h2>
+          <dl class="project-facts">
+            <div><dt>Contribution</dt><dd>Conceptual measurement-design framework</dd></div>
+            <div><dt>Comparison unit</dt><dd>Cost per defensible score</dd></div>
+            <div><dt>Decision rule</dt><dd>Least costly design that satisfies declared quality thresholds</dd></div>
+            <div><dt>Status</dt><dd>Preprint, 2026</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <section class="related-projects section-shell" aria-labelledby="related-title">
+        <p class="eyebrow">Continue reading</p><h2 id="related-title">Related projects</h2>
+        <div class="related-grid">
+          <a href="../conditional-dependability/"><span>Empirical study</span><strong>Nonuniform dependability across response conditions</strong></a>
+          <a href="../construct-drift/"><span>Validity argument</span><strong>AI-mediated construct drift in language assessment</strong></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer section-shell"><span>© 2026 Yi Gui</span><span>Psychometric Data Scientist · Iowa City, Iowa</span></footer>
+  </body>
+</html>
