@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Yi Gui's dissertation-origin research program on transfer learning for generic automated scoring of statewide-assessment practice essays." />
+    <title>Generic Essay Scorer | Yi Gui</title>
+    <link rel="canonical" href="https://yi-gui.org/research/generic-essay-scorer/" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Yi Gui" />
+    <meta property="og:title" content="Generic Essay Scorer | Yi Gui" />
+    <meta property="og:description" content="A dissertation-origin program on whether transfer learning can support prompt-general practice-test scoring when target-prompt data are scarce." />
+    <meta property="og:url" content="https://yi-gui.org/research/generic-essay-scorer/" />
+    <meta property="og:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "Developing a Generic Scorer for Practice Writing Tests of Statewide Assessment Essays with Natural Language Processing Transfer Learning Techniques",
+        "author": { "@type": "Person", "@id": "https://yi-gui.org/#person", "name": "Yi Gui" },
+        "datePublished": "2024",
+        "identifier": "https://doi.org/10.25820/etd.007612",
+        "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Developing-a-generic-scorer-for-practice/9984698053702771",
+        "mainEntityOfPage": "https://yi-gui.org/research/generic-essay-scorer/",
+        "learningResourceType": "Doctoral dissertation",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../../#top" aria-label="Yi Gui home"><span class="wordmark-mark" aria-hidden="true">YG</span><span>Yi Gui</span></a>
+      <nav aria-label="Primary navigation"><a href="../../#research">Research</a><a href="../../#publications">Publications</a><a href="../../#software">Software</a><a href="../../cv/">CV</a><a href="../../#contact">Contact</a></nav>
+      <a class="header-link" href="mailto:yi_gui@outlook.com">Email</a>
+    </header>
+    <main id="main-content">
+      <section class="project-hero section-shell" aria-labelledby="project-title">
+        <p class="eyebrow">Research program · Dissertation origin · 2024–2025</p>
+        <h1 id="project-title">Generic Essay Scorer</h1>
+        <p class="project-deck">This program asks whether transfer learning can support timely, prompt-general scoring for low-stakes statewide-assessment practice essays when prompt-specific training data are limited.</p>
+        <div class="project-meta"><span>Yi Gui</span><span>University of Iowa</span><span>DOI: 10.25820/etd.007612</span></div>
+        <div class="project-actions"><a class="button button-primary" href="https://iro.uiowa.edu/esploro/outputs/doctoral/Developing-a-generic-scorer-for-practice/9984698053702771" target="_blank" rel="noreferrer">Read the open dissertation</a><a class="text-link" href="../../#research">Back to research programs</a></div>
+      </section>
+
+      <section class="project-takeaway" aria-labelledby="generic-takeaway">
+        <div class="section-shell project-takeaway-grid">
+          <p class="eyebrow" id="generic-takeaway">Key finding</p>
+          <blockquote>More pre-training did not automatically improve cross-grade scoring. The relevance and quality of source material mattered more than simply adding another pre-training stage.</blockquote>
+        </div>
+      </section>
+
+      <div class="section-shell project-layout">
+        <article class="project-copy">
+          <section aria-labelledby="generic-question">
+            <p class="eyebrow">Research question</p>
+            <h2 id="generic-question">Can a scorer trained across prompts provide useful practice-test scores on a held-out grade?</h2>
+            <p>Operational AES is often prompt-dependent and requires large labeled samples for each target task. This research instead treats online practice testing as a lower-stakes transfer problem: build an accessible scorer that can generalize beyond the exact prompts and grades used for training.</p>
+          </section>
+
+          <section aria-labelledby="generic-design">
+            <p class="eyebrow">Study design</p>
+            <h2 id="generic-design">Three transfer conditions tested what additional pre-training actually contributed.</h2>
+            <figure class="research-figure">
+              <p class="figure-label">Dissertation experiment · BERT representations + ordinal logistic regression</p>
+              <div class="evidence-strip">
+                <div><span>Control</span><strong>No extra</strong><p>Model without an additional domain pre-training stage.</p></div>
+                <div><span>Broad source</span><strong>12,970</strong><p>ASAP essays used for additional in-domain pre-training.</p></div>
+                <div><span>Target-like source</span><strong>500</strong><p>SWAS essays used for within-task pre-training.</p></div>
+              </div>
+              <figcaption>Models learned from 9th- and 11th-grade statewide-assessment essays and were evaluated on held-out 10th-grade essays. Outcomes included QWK, MAE, accuracy, precision, recall, and F1.</figcaption>
+            </figure>
+          </section>
+
+          <section aria-labelledby="generic-findings">
+            <p class="eyebrow">What the study found</p>
+            <h2 id="generic-findings">Transfer depended on the trait and the source material.</h2>
+            <ul class="conclusion-list">
+              <li>The control condition often matched or exceeded the model further pre-trained on the smaller SWAS sample.</li>
+              <li>Language Use scoring patterns were comparatively consistent across all three groups.</li>
+              <li>The ASAP-pre-trained group performed especially well for the Prompt Task trait.</li>
+              <li>Additional pre-training alone was not a guarantee of improvement for a distinct downstream scoring task.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="generic-progression">
+            <p class="eyebrow">How the work developed</p>
+            <h2 id="generic-progression">The dissertation became a visible research line.</h2>
+            <div class="contrast-stack">
+              <div class="contrast-row"><strong>Dissertation 2024</strong><span>Established the transfer-learning design and the cross-grade practice-test problem.</span></div>
+              <div class="contrast-row"><strong>AERA 2025</strong><span>Moved the work into a broader educational-research discussion through a roundtable.</span></div>
+              <div class="contrast-row contrast-row-emphasis"><strong>AIME Con 2025</strong><span>Focused the conference version on developing a generic scorer for online practice writing tests.</span></div>
+            </div>
+          </section>
+
+          <section aria-labelledby="generic-boundary">
+            <p class="eyebrow">Evidence boundary</p>
+            <h2 id="generic-boundary">The study establishes feasibility and design lessons, not universal prompt generalization.</h2>
+            <p>The data were imbalanced and represented a limited prompt set. The dissertation explicitly calls for balanced samples, more prompts, and alternative experimental designs before broader claims about generic scoring can be made.</p>
+          </section>
+        </article>
+        <aside class="project-aside" aria-labelledby="generic-facts">
+          <h2 id="generic-facts">Program at a glance</h2>
+          <dl class="project-facts">
+            <div><dt>Use case</dt><dd>Low-stakes online practice writing</dd></div>
+            <div><dt>Representation</dt><dd>BERT transfer learning</dd></div>
+            <div><dt>Score model</dt><dd>Ordinal logistic regression</dd></div>
+            <div><dt>Transfer test</dt><dd>Grades 9 and 11 to grade 10</dd></div>
+            <div><dt>Origin</dt><dd>University of Iowa dissertation, 2024</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer section-shell"><span>© 2026 Yi Gui</span><span>Psychometric Data Scientist · Iowa City, Iowa</span></footer>
+  </body>
+</html>
