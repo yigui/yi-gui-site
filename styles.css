@@ -51,13 +51,16 @@ h1 em { color: var(--warm); font-style: normal; }
 
 .signal-bar { color: var(--white); background: var(--blue); }
 .signal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; padding: 22px 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
-.content-section { padding-top: 130px; padding-bottom: 130px; }
+.content-section { padding-top: 84px; padding-bottom: 84px; }
+.patent-feature { padding-top: 58px; padding-bottom: 24px; }
+.patent-feature h2 { max-width: 750px; font-size: clamp(2rem, 4vw, 3.4rem); }
+.patent-feature > p:not(.eyebrow) { max-width: 720px; color: var(--muted); }
 .section-heading { max-width: 720px; margin-bottom: 46px; }
 .section-heading h2 { font-size: clamp(2.5rem, 4.5vw, 4.6rem); }
 .research-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 2px; background: var(--line); }
-.research-card { min-height: 330px; padding: 32px; background: var(--white); }
+.research-card { min-height: 260px; padding: 28px; background: var(--white); }
 .research-card-featured { color: var(--white); background: var(--blue-deep); }
-.card-number { display: block; margin-bottom: 74px; color: var(--warm); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
+.card-number { display: block; margin-bottom: 36px; color: var(--warm); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
 .research-card h3 { max-width: 260px; margin-bottom: 17px; font-family: "Source Serif 4", Georgia, serif; font-size: 30px; font-weight: 500; letter-spacing: -0.03em; }
 .research-card p { max-width: 310px; margin: 0 0 28px; color: var(--muted); }
 .research-card-featured p { color: #d9e6ea; }
@@ -71,6 +74,12 @@ h1 em { color: var(--warm); font-style: normal; }
 .publication-year, .publication-type { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; }
 .publication-type { text-align: right; }
 .publication-title { font-family: "Source Serif 4", Georgia, serif; font-size: 21px; line-height: 1.28; }
+.publication-title small { display: block; margin-top: 9px; color: var(--muted); font-family: "DM Sans", system-ui, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; }
+.conference-preview { margin-top: 56px; padding-top: 30px; border-top: 1px solid var(--line); }
+.conference-preview h3 { color: var(--blue); font-family: "Source Serif 4", Georgia, serif; font-size: 2rem; font-weight: 500; }
+.conference-preview > p { color: var(--muted); }
+.conference-preview ul { display: grid; gap: 12px; padding-left: 1.3rem; }
+.conference-preview .text-link { margin-top: 14px; }
 
 .software-section { padding-top: 26px; }
 .software-heading { max-width: 800px; }
@@ -97,6 +106,11 @@ h1 em { color: var(--warm); font-style: normal; }
 .about-links .text-link { color: var(--mint); }
 
 .cv-section { padding: 130px 0; background: var(--white); }
+.cv-page .cv-section { padding-top: 72px; }
+.cv-teaser { padding-top: 72px; padding-bottom: 88px; }
+.cv-teaser h2 { max-width: 680px; font-size: clamp(2.3rem, 4vw, 3.6rem); }
+.cv-teaser p:not(.eyebrow) { max-width: 720px; color: var(--muted); }
+.cv-teaser .text-link { margin-left: 20px; }
 .cv-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 0.6fr); gap: 70px; padding-bottom: 70px; border-bottom: 1px solid var(--ink); }
 .cv-intro h2 { max-width: 700px; font-size: clamp(2.7rem, 5vw, 5rem); }
 .cv-intro-actions { align-self: end; }
@@ -212,4 +226,8 @@ h1 em { color: var(--warm); font-style: normal; }
   .highlight-foundation { display: block; }
   .highlight-foundation p { color: var(--ink); }
   .highlight-link { display: none; }
+}
+@media print {
+  .cv-teaser, .conference-preview { display: none !important; }
+  .cv-page .cv-section { padding: 0; }
 }

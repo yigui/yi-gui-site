@@ -8,6 +8,16 @@
       content="Yi Gui is a psychometric data scientist researching educational measurement, automated essay scoring, and responsible AI evaluation."
     />
     <title>Yi Gui | Psychometric Data Scientist</title>
+    <link rel="canonical" href="https://yi-gui.org/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yi Gui" />
+    <meta property="og:title" content="Yi Gui | Psychometric Data Scientist" />
+    <meta property="og:description" content="Research on defensible automated scoring, measurement design, and open psychometric software." />
+    <meta property="og:url" content="https://yi-gui.org/" />
+    <meta property="og:image" content="https://yi-gui.org/yi-gui-professional-headshot.jpg" />
+    <meta property="og:image:alt" content="Portrait of Yi Gui" />
+    <meta name="twitter:card" content="summary" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,7 +37,7 @@
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#software">Software</a>
-        <a href="#cv">CV</a>
+        <a href="cv/">CV</a>
         <a href="#contact">Contact</a>
       </nav>
       <a class="header-link" href="mailto:yi_gui@outlook.com">Email</a>
@@ -43,7 +53,7 @@
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#research">Explore the research</a>
-            <a class="text-link" href="#cv">Read my CV</a>
+            <a class="text-link" href="cv/">Read my CV</a>
             <a class="text-link" href="https://www.linkedin.com/in/yi-gui-b0a80373/" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
         </div>
@@ -72,6 +82,13 @@
         </div>
       </section>
 
+      <section class="patent-feature section-shell" aria-labelledby="patent-feature-title">
+        <p class="eyebrow">Invention · U.S. provisional application 64/054,056</p>
+        <h2 id="patent-feature-title">A measurement-informed system for cost-aware automated scoring.</h2>
+        <p>The proposed workflow connects discourse diagnostics, reliability-constrained routing, subgroup monitoring, and cost per valid score. Filed April 30, 2026.</p>
+        <a class="text-link" href="cv/#patents">Patent details in CV</a>
+      </section>
+
       <section id="research" class="section-shell content-section" aria-labelledby="research-title">
         <div class="section-heading">
           <p class="eyebrow">What I work on</p>
@@ -81,18 +98,18 @@
           <article class="research-card research-card-featured">
             <span class="card-number" aria-hidden="true">01</span>
             <h3>Automated essay scoring</h3>
-            <p>Understanding when automated scores are useful, trustworthy, and fit for the decisions they support.</p>
+            <p>Connect model agreement to the validity of the score interpretation, including what changes when scoring conditions or the target domain shift.</p>
             <a class="text-link" href="#publications">See selected work</a>
           </article>
           <article class="research-card">
             <span class="card-number" aria-hidden="true">02</span>
             <h3>Dependability under changing conditions</h3>
-            <p>Studying how response conditions, domains, and targets change the reliability of assessment systems.</p>
+            <p>Conditional generalizability asks whose scores remain dependable across response conditions, rather than hiding differences in one overall reliability estimate.</p>
           </article>
           <article class="research-card">
             <span class="card-number" aria-hidden="true">03</span>
             <h3>Cost-aware measurement</h3>
-            <p>Moving beyond model efficiency toward measurement designs that are auditable, scalable, and defensible.</p>
+            <p>A four-layer cost framework moves from metering to allocation, unit economics, and decisions; its proposed comparison unit is cost per valid score.</p>
           </article>
         </div>
       </section>
@@ -108,19 +125,31 @@
         <div class="publication-list">
           <a class="publication-row" href="https://arxiv.org/abs/2610.19287" target="_blank" rel="noreferrer">
             <span class="publication-year">2026</span>
-            <span class="publication-title">From Efficiency to Sufficiency: The Cost-Aware Measurement Design Framework for Automated Essay Scoring</span>
+            <span class="publication-title">From Efficiency to Sufficiency: The Cost-Aware Measurement Design Framework for Automated Essay Scoring <small>Conceptual contribution: compares defensible scoring designs through cost per valid score and quality–cost sufficiency.</small></span>
             <span class="publication-type">Preprint</span>
           </a>
           <a class="publication-row" href="https://arxiv.org/abs/2607.11981" target="_blank" rel="noreferrer">
             <span class="publication-year">2026</span>
-            <span class="publication-title">Evaluating Nonuniform Dependability Across Response Conditions: A Conditional Generalizability Framework Illustrated in Automated Essay Scoring</span>
+            <span class="publication-title">Evaluating Nonuniform Dependability Across Response Conditions: A Conditional Generalizability Framework Illustrated in Automated Essay Scoring <small>Research question: how does score dependability vary with the response conditions under which it is evaluated?</small></span>
             <span class="publication-type">Preprint</span>
           </a>
           <a class="publication-row" href="https://arxiv.org/abs/2607.11213" target="_blank" rel="noreferrer">
             <span class="publication-year">2026</span>
-            <span class="publication-title">When the Target Domain Changes: AI-Mediated Construct Drift in High-Stakes English Language Assessment</span>
+            <span class="publication-title">When the Target Domain Changes: AI-Mediated Construct Drift in High-Stakes English Language Assessment <small>Research question: what happens to score meaning when an AI-mediated assessment changes its target domain?</small></span>
             <span class="publication-type">Preprint</span>
           </a>
+        </div>
+        <div class="conference-preview">
+          <h3>Selected conference work</h3>
+          <p>Grouped by research project; proceedings and presentations are identified separately.</p>
+          <ul>
+            <li><strong>Compressing Dimensions, Expanding Access</strong> — NCME 2026 proceedings and paper session.</li>
+            <li><strong>From Entropy to Generalizability</strong> — NCME 2026 proceedings and coordinated paper session; related entropy-aware reliability work at AIME Con 2025.</li>
+            <li><strong>Developing a Generic Essay Scorer</strong> — AIME Con 2025 proceedings and presentation; AERA 2025 roundtable.</li>
+            <li><strong>Efficient AES: Dimensionality Compression and Distillation</strong> — AIME Con 2025 proceedings and coordinated paper session.</li>
+            <li><strong>A Python-Based Automated Test Assembly System</strong> — NCME 2025 innovative demonstration.</li>
+          </ul>
+          <a class="text-link" href="cv/#conference-work">Full conference record in CV</a>
         </div>
       </section>
 
@@ -170,230 +199,12 @@
         </div>
       </section>
 
-      <section id="cv" class="cv-section" aria-labelledby="cv-title">
-        <div class="section-shell">
-          <div class="cv-intro">
-            <div>
-              <p class="eyebrow">Curriculum vitae</p>
-              <h2 id="cv-title">Experience, education, and scholarly work</h2>
-            </div>
-            <div class="cv-intro-actions">
-              <p>This CV is presented as accessible web text. A PDF version is also available for printing and offline reference.</p>
-              <a class="button button-secondary" href="Yi_Gui_CV_reorganized.pdf" download>Download CV as PDF</a>
-            </div>
-          </div>
-
-          <div class="cv-layout">
-            <aside class="cv-sidebar" aria-label="CV sections">
-              <nav class="cv-nav" aria-label="Curriculum vitae navigation">
-                <a href="#cv-highlights">Highlights</a>
-                <a href="#experience">Experience</a>
-                <a href="#education">Education</a>
-                <a href="#patents">Patent</a>
-                <a href="#research-software">Software</a>
-                <a href="#conference-work">Conference work</a>
-                <a href="#skills">Skills</a>
-                <a href="#honors">Honors</a>
-              </nav>
-            </aside>
-
-            <div class="cv-content">
-              <section id="cv-highlights" class="cv-block" aria-labelledby="highlights-title">
-                <h3 id="highlights-title">Highlights</h3>
-                <div class="highlight-grid">
-                  <article class="highlight-card highlight-card-patent">
-                    <p class="highlight-kicker">Patent</p>
-                    <h4>Patent-pending innovation in automated scoring</h4>
-                    <p>Inventor of the <cite>Measurement-Informed Cost-Aware Automated Scoring Decision System</cite>. U.S. Provisional Patent Application No. <strong>64/054,056</strong>, filed <strong>April 30, 2026</strong>. The system combines discourse-level diagnostics, reliability-constrained routing, subgroup monitoring, and cost-per-valid-score optimization.</p>
-                    <a class="highlight-link" href="#patents">View patent details</a>
-                  </article>
-
-                  <article class="highlight-card highlight-card-software">
-                    <p class="highlight-kicker">Research software</p>
-                    <h4>Creator and developer of GENOVA Studio</h4>
-                    <p>Developed and released <strong>GENOVA Studio v1.0.0</strong>, open-source desktop software for generalizability-theory analysis, including variance-component estimation, unbalanced designs, and multivariate measurement applications. Released under the BSD 3-Clause License and archived on Zenodo.</p>
-                    <a class="highlight-link" href="#research-software">View software · doi:10.5281/zenodo.24358906</a>
-                  </article>
-
-                  <article class="highlight-card">
-                    <p class="highlight-kicker">Research identity</p>
-                    <h4>AI for defensible automated scoring</h4>
-                    <p>Specialize in applying transformer models, large language models, and psychometric methods to automated essay scoring—connecting predictive performance with validity, reliability, fairness, interpretability, and operational cost.</p>
-                    <a class="highlight-link" href="#publications">Explore selected research</a>
-                  </article>
-
-                  <article class="highlight-card">
-                    <p class="highlight-kicker">Psychometric practice</p>
-                    <h4>Large-scale assessment operations</h4>
-                    <p>Conduct psychometric research and operational analyses at Measurement Incorporated, including equating, form evaluation, item-bank development, technical reporting, reproducible quality control, and evaluation of AI-enabled scoring systems.</p>
-                    <a class="highlight-link" href="#experience">View professional experience</a>
-                  </article>
-                </div>
-
-                <article class="highlight-foundation">
-                  <div>
-                    <p class="highlight-kicker">Interdisciplinary foundation</p>
-                    <h4>Measurement science grounded in data science</h4>
-                  </div>
-                  <p>PhD in Educational Measurement and Statistics and MS in Data Science from the University of Iowa, with research spanning automated essay scoring, generalizability theory, cost-aware measurement design, and responsible AI evaluation.</p>
-                </article>
-              </section>
-
-              <section id="experience" class="cv-block" aria-labelledby="experience-title">
-                <h3 id="experience-title">Professional experience</h3>
-
-                <article class="cv-entry">
-                  <div class="cv-entry-heading">
-                    <div><h4>Measurement Incorporated</h4><p>Psychometric Data Scientist</p></div>
-                    <p class="cv-date">January 2026–Present</p>
-                  </div>
-                  <ul>
-                    <li>Conduct psychometric research and operational analyses for large-scale educational assessments, focusing on AI-enabled scoring systems, validity, reliability, and fairness.</li>
-                    <li>Support the development, evaluation, and monitoring of automated scoring and measurement models, including analyses of scoring consistency and model performance.</li>
-                    <li>Perform item analysis, IRT-based calibration, and technical reviews to support the quality and defensibility of operational assessment programs.</li>
-                    <li>Collaborate with cross-functional teams to integrate psychometric best practices into AI-driven assessment systems.</li>
-                    <li>Contribute to <strong>LEAP Connect</strong> psychometric operations across data preparation, equating, form evaluation, item-bank updates, technical reporting, and independent quality control.</li>
-                    <li>Build reproducible <strong>R</strong> workflows, reconcile source files and statistical outputs, and translate complex analyses into review-ready materials for assessment teams.</li>
-                    <li>Evaluate candidate forms using item statistics, DIF and fit checks, and test characteristic and information curves, documenting assumptions and parameter provenance.</li>
-                  </ul>
-                </article>
-
-                <article class="cv-entry">
-                  <div class="cv-entry-heading">
-                    <div><h4>College Board</h4><p>Psychometric Intern, CAPR Team</p></div>
-                    <p class="cv-date">2023–2025</p>
-                  </div>
-                  <ul>
-                    <li>Conducted automated essay scoring research and system development for WritePlacer® and SAT® essays using advanced AI techniques.</li>
-                    <li>Programmed stand-alone automated test assembly and DIF detection algorithms in Python; applied the assembly algorithms to provide item pools for the Skills Insight™ product of ACCUPLACER®.</li>
-                    <li>Created CLEP® preliminary item analysis reports for Introductory Psychology, Calculus, Information Systems, and Principles of Macroeconomics.</li>
-                    <li>Drafted standard operating procedures for CLEP preliminary item analysis and automated test assembly input files, then led tutorial sessions for colleagues.</li>
-                    <li>Produced item analysis reports and performed item calibrations, scale-score equating, IRT plot reviews, and assembly guideline reviews.</li>
-                    <li>Drafted the 2025 CLEP Biology Standard Setting Report and supported video-based standard setting sessions through analyses, documentation, and panelist guidance.</li>
-                    <li>Developed Python scripts to automate quality-control tasks for testlet assembly inputs, testlet reviews, and assembly guideline workbooks.</li>
-                  </ul>
-                </article>
-
-                <article class="cv-entry">
-                  <div class="cv-entry-heading">
-                    <div><h4>Iowa Testing Programs, University of Iowa</h4><p>Research Assistant</p></div>
-                    <p class="cv-date">2015–2022</p>
-                  </div>
-                  <ul>
-                    <li>Contributed to test manuals and technical reports for the Iowa Statewide Assessment of Student Progress.</li>
-                    <li>Conducted item analysis, calibration, and equating using item response theory and classical test theory.</li>
-                    <li>Led and contributed to validity studies and psychometric analyses for the Iowa Test of Basic Skills.</li>
-                    <li>Contributed to the alignment study of the Iowa Test of Basic Skills with the Common Core State Standards.</li>
-                  </ul>
-                </article>
-
-                <article class="cv-entry cv-entry-compact">
-                  <div class="cv-entry-heading">
-                    <div><h4>JJL Overseas Education Consulting Service Co., Ltd.</h4><p>Educational Consultant for Overseas Study</p></div>
-                    <p class="cv-date">2014–2015</p>
-                  </div>
-                </article>
-
-                <article class="cv-entry cv-entry-compact">
-                  <div class="cv-entry-heading">
-                    <div><h4>Denver Public Schools</h4><p>8th-Grade Math Teacher, Denver Math Fellows Program</p></div>
-                    <p class="cv-date">2013–2014</p>
-                  </div>
-                </article>
-
-                <article class="cv-entry cv-entry-compact">
-                  <div class="cv-entry-heading">
-                    <div><h4>University of Iowa</h4><p>Teaching Assistant, Department of Political Science</p></div>
-                    <p class="cv-date">2012–2013</p>
-                  </div>
-                  <p>Taught Understanding Political Research, Introduction to Political Media, and Introduction to Political Economy.</p>
-                </article>
-              </section>
-
-              <section id="education" class="cv-block" aria-labelledby="education-title">
-                <h3 id="education-title">Education</h3>
-                <article class="cv-entry">
-                  <div class="cv-entry-heading"><div><h4>PhD, Educational Measurement and Statistics</h4><p>University of Iowa</p></div><p class="cv-date">2024</p></div>
-                  <p><strong>Dissertation:</strong> <cite>Developing a Generic Scorer for Practice Writing Tests of Statewide Assessment Essays with Natural Language Processing Transfer Learning Techniques</cite></p>
-                  <p><strong>Research areas:</strong> automated essay scoring, machine learning in educational measurement, test equating, and automated test assembly.</p>
-                </article>
-                <article class="cv-entry cv-entry-compact">
-                  <div class="cv-entry-heading"><div><h4>MS, Data Science</h4><p>University of Iowa</p></div><p class="cv-date">2020</p></div>
-                  <p>Research area: machine learning in educational assessments.</p>
-                </article>
-                <article class="cv-entry cv-entry-compact">
-                  <div class="cv-entry-heading"><div><h4>MA, Political Science</h4><p>University of Iowa</p></div><p class="cv-date">2013</p></div>
-                </article>
-                <article class="cv-entry cv-entry-compact">
-                  <div class="cv-entry-heading"><div><h4>BS, Electrical Engineering</h4><p>Harbin Engineering University</p></div><p class="cv-date">2008</p></div>
-                </article>
-              </section>
-
-              <section id="patents" class="cv-block" aria-labelledby="patents-title">
-                <h3 id="patents-title">Patents and intellectual property</h3>
-                <article class="cv-entry">
-                  <div class="cv-entry-heading"><div><h4>Measurement-Informed Cost-Aware Automated Scoring Decision System</h4><p>Gui, Y.</p></div><p class="cv-date">2026</p></div>
-                  <p>U.S. Provisional Patent Application No. 64/054,056, filed April 30, 2026. The system introduces a discourse-conditioned automated essay scoring workflow integrating diagnostic representation, reliability-constrained routing, subgroup monitoring, and cost-per-valid-score optimization.</p>
-                </article>
-              </section>
-
-              <section id="research-software" class="cv-block" aria-labelledby="research-software-title">
-                <h3 id="research-software-title">Research software</h3>
-                <article class="cv-entry">
-                  <div class="cv-entry-heading"><div><h4>GENOVA Studio</h4><p>Creator and developer</p></div><p class="cv-date">2026</p></div>
-                  <p>Open-source desktop software for generalizability-theory analysis, including variance-component estimation, unbalanced designs, and multivariate measurement applications. Version 1.0.0 is archived on Zenodo under a BSD 3-Clause license.</p>
-                  <p><a class="text-link" href="https://github.com/YIGUI-ai/genova-studio" target="_blank" rel="noreferrer">GitHub repository</a> · <a class="text-link" href="https://doi.org/10.5281/zenodo.24358906" target="_blank" rel="noreferrer">doi:10.5281/zenodo.24358906</a></p>
-                </article>
-              </section>
-
-              <section id="conference-work" class="cv-block" aria-labelledby="conference-title">
-                <h3 id="conference-title">Conference proceedings and presentations</h3>
-                <h4 class="cv-subheading">Proceedings</h4>
-                <ol class="citation-list">
-                  <li>Gui, Y. (2026). <cite>Compressing Dimensions, Expanding Access: Efficient Transformer Models for Automated Essay Scoring (AES)</cite>. Proceedings of the Annual Meeting of the National Council on Measurement in Education, Los Angeles, California.</li>
-                  <li>Gui, Y. (2026). <cite>From Entropy to Generalizability: Strengthening Automated Essay Scoring Reliability and Sustainability</cite>. Proceedings of the Annual Meeting of the National Council on Measurement in Education, Los Angeles, California.</li>
-                  <li>Gui, Y. (2025). <cite>Developing a Generic Essay Scorer for Online Practice Writing Tests of Statewide Assessments</cite>. Proceedings of the Artificial Intelligence in Measurement and Education Conference, Pittsburgh, Pennsylvania.</li>
-                  <li>Gui, Y. (2025). <cite>Efficient AES: Dimensionality Compression and Distillation in Transformer-Based Models</cite>. Proceedings of the Artificial Intelligence in Measurement and Education Conference, Pittsburgh, Pennsylvania.</li>
-                </ol>
-
-                <h4 class="cv-subheading">Presentations</h4>
-                <ol class="citation-list">
-                  <li>Gui, Y. (2026, April 11). <cite>Compressing Dimensions, Expanding Access: Efficient Transformer Models for Automated Essay Scoring (AES)</cite> [Paper session]. NCME Annual Meeting, Los Angeles, California.</li>
-                  <li>Gui, Y. (2026, April 9). <cite>From Entropy to Generalizability: Strengthening Automated Essay Scoring Reliability and Sustainability</cite> [Coordinated paper session]. NCME Annual Meeting, Los Angeles, California.</li>
-                  <li>Gui, Y. (2025). <cite>Developing a Generic Essay Scorer for Online Practice Writing Tests of Statewide Assessments</cite> [Conference presentation]. AIME Con, Pittsburgh, Pennsylvania.</li>
-                  <li>Gui, Y. (2025, April 25). <cite>Developing a Generic Essay Scorer for Online Practice Writing Tests of Statewide Assessments</cite> [Roundtable session]. AERA Annual Meeting, Denver, Colorado.</li>
-                  <li>Gui, Y. (2025). <cite>A Python-Based Automated Test Assembly (ATA) System</cite> [Innovative demonstration]. NCME Annual Meeting, Denver, Colorado.</li>
-                  <li>Gui, Y. (2025). <cite>Entropy-Aware Reliability in Automated Essay Scoring: A Generalizability Perspective</cite> [Paper session]. AIME Con, Pittsburgh, Pennsylvania.</li>
-                  <li>Gui, Y. (2025, October 28). <cite>Efficient AES: Dimensionality Compression and Distillation in Transformer-Based Models</cite> [Coordinated paper session]. AIME Con, Pittsburgh, Pennsylvania.</li>
-                  <li>Gui, Y. (2016). <cite>Evaluating the Consistency of ITBS Alignment Evidence with Common Core State Standards Initiative</cite>. Iowa Educational Research and Evaluation Association Annual Conference.</li>
-                </ol>
-              </section>
-
-              <section id="skills" class="cv-block" aria-labelledby="skills-title">
-                <h3 id="skills-title">Professional skills</h3>
-                <p class="skills-intro">I bring psychometric methods, AI evaluation, and research software together to design and assess educational measurement systems.</p>
-                <div class="skills-grid">
-                  <article><h4>Psychometrics &amp; validity</h4><p>Item analysis, IRT calibration, test equating, DIF, and evidence for reliable, fair score interpretation.</p></article>
-                  <article><h4>Generalizability &amp; dependability</h4><p>Variance components, G- and D-studies, multivariate designs, and evaluation across response conditions; creator of GENOVA Studio.</p></article>
-                  <article><h4>Automated scoring &amp; NLP</h4><p>Essay scoring with transformer and language models, transfer learning, cross-prompt evaluation, and agreement analysis.</p></article>
-                  <article><h4>Assessment design &amp; operations</h4><p>Automated test assembly, item-pool and form quality control, standard-setting analyses, and technical reporting.</p></article>
-                  <article><h4>Cost-aware measurement</h4><p>Comparing scoring designs through performance, dependability, resource use, and cost per defensible score.</p></article>
-                  <article><h4>Research programming &amp; tools</h4><p>Python, R, SAS, and SQL; scikit-learn, PyTorch, TensorFlow, and Hugging Face; reproducible reporting with LaTeX, R Markdown, and Jupyter.</p></article>
-                </div>
-              </section>
-
-              <section id="honors" class="cv-block" aria-labelledby="honors-title">
-                <h3 id="honors-title">Awards and honors</h3>
-                <ul class="honors-list">
-                  <li><span>Maureen Medberry Snell Education Award, University of Iowa</span><span>2020–2021</span></li>
-                  <li><span>Math Fellow Award, Denver Public Schools</span><span>2013–2014</span></li>
-                  <li><span>Yu Qing Scholarship for Political Science Studies</span><span>2009–2010</span></li>
-                  <li><span>Annual National Undergraduate Scholarship, Harbin Engineering University</span><span>2006–2008</span></li>
-                </ul>
-              </section>
-            </div>
-          </div>
-        </div>
+      <section id="cv" class="section-shell cv-teaser" aria-labelledby="cv-teaser-title">
+        <p class="eyebrow">Curriculum vitae</p>
+        <h2 id="cv-teaser-title">Experience, education, and scholarly work</h2>
+        <p>Psychometric research and operations at Measurement Incorporated, College Board, and Iowa Testing Programs. PhD in Educational Measurement and Statistics; MS in Data Science.</p>
+        <a class="button button-secondary" href="cv/">Read the accessible web CV</a>
+        <a class="text-link" href="Yi_Gui_CV_reorganized.pdf" download>Download PDF</a>
       </section>
 
       <section id="contact" class="contact-section">
@@ -409,6 +220,11 @@
         </div>
       </section>
     </main>
+    <script>
+      const cvFragments = new Set(["experience", "education", "patents", "research-software", "conference-work", "skills", "honors", "cv-highlights"]);
+      const fragment = decodeURIComponent(location.hash.slice(1));
+      if (cvFragments.has(fragment)) location.replace("cv/#" + encodeURIComponent(fragment));
+    </script>
 
     <footer class="site-footer section-shell">
       <span>© 2026 Yi Gui</span>
