@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Yi Gui's research on how discourse type conditions the linguistic meaning of effectiveness labels in PERSUADE 2.0." />
+    <title>Discourse Factors in AES | Yi Gui</title>
+    <link rel="canonical" href="https://yi-gui.org/research/discourse-factors/" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Yi Gui" />
+    <meta property="og:title" content="Discourse Factors in AES | Yi Gui" />
+    <meta property="og:description" content="Effectiveness labels do not carry one context-free linguistic meaning across discourse types." />
+    <meta property="og:url" content="https://yi-gui.org/research/discourse-factors/" />
+    <meta property="og:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "headline": "Latent Factors of Discourse Type and Effectiveness in PERSUADE 2.0 for AES",
+        "author": { "@type": "Person", "@id": "https://yi-gui.org/#person", "name": "Yi Gui" },
+        "datePublished": "2026-10",
+        "url": "https://aclanthology.org/2026.aimecon-sessions.27/",
+        "mainEntityOfPage": "https://yi-gui.org/research/discourse-factors/",
+        "pagination": "251-259",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../../#top" aria-label="Yi Gui home"><span class="wordmark-mark" aria-hidden="true">YG</span><span>Yi Gui</span></a>
+      <nav aria-label="Primary navigation"><a href="../../#research">Research</a><a href="../../#publications">Publications</a><a href="../../#software">Software</a><a href="../../cv/">CV</a><a href="../../#contact">Contact</a></nav>
+      <a class="header-link" href="mailto:yi_gui@outlook.com">Email</a>
+    </header>
+    <main id="main-content">
+      <section class="project-hero section-shell" aria-labelledby="project-title">
+        <p class="eyebrow">Research program · Empirical study · 2026</p>
+        <h1 id="project-title">Discourse Factors in AES</h1>
+        <p class="project-deck">Rather than treating “effective” as a single linguistic profile, this study asks whether the evidence associated with effectiveness changes with the function a discourse segment performs.</p>
+        <div class="project-meta"><span>Yi Gui</span><span>PERSUADE 2.0</span><span>144,289 segments</span></div>
+        <div class="project-actions"><a class="button button-primary" href="https://aclanthology.org/2026.aimecon-sessions.27/" target="_blank" rel="noreferrer">Read the proceedings paper</a><a class="text-link" href="../../#research">Back to research programs</a></div>
+      </section>
+
+      <section class="project-takeaway" aria-labelledby="discourse-takeaway">
+        <div class="section-shell project-takeaway-grid">
+          <p class="eyebrow" id="discourse-takeaway">Key finding</p>
+          <blockquote>Effectiveness had a robust interaction with discourse type. Much of the strongest signal reflected elaboration, but smaller length-robust patterns remained.</blockquote>
+        </div>
+      </section>
+
+      <div class="section-shell project-layout">
+        <article class="project-copy">
+          <section aria-labelledby="discourse-question">
+            <p class="eyebrow">Research question</p>
+            <h2 id="discourse-question">Does “effective writing” look linguistically the same in a claim, rebuttal, lead, or piece of evidence?</h2>
+            <p>The study combines traditional NLP features with latent components, cell-capped multivariate analysis, and essay-level mixed-effects models. Its central test is the discourse-type-by-effectiveness interaction: whether the linguistic profile separating Ineffective, Adequate, and Effective segments stays parallel across discourse functions.</p>
+          </section>
+
+          <section aria-labelledby="discourse-evidence">
+            <p class="eyebrow">Empirical pattern</p>
+            <h2 id="discourse-evidence">The interaction was real, but its meaning required decomposition.</h2>
+            <figure class="research-figure">
+              <p class="figure-label">PERSUADE 2.0 · segment-level and essay-clustered analyses</p>
+              <div class="evidence-strip">
+                <div><span>Full corpus</span><strong>144,289</strong><p>Discourse segments nested within essays.</p></div>
+                <div><span>Cell-capped sample</span><strong>30,718</strong><p>Used to reduce the original imbalance in type-by-effectiveness cells.</p></div>
+                <div><span>Interaction</span><strong>Pillai .093</strong><p>Robust multivariate discourse-type-by-effectiveness structure.</p></div>
+              </div>
+              <figcaption>PC1 carried the largest component-level interaction (partial η² = .039), followed by PC3 (.014), PC2 (.011), and PC6 (.008). The ordering and direction of effectiveness contrasts were not parallel across discourse types.</figcaption>
+            </figure>
+          </section>
+
+          <section aria-labelledby="discourse-meaning">
+            <p class="eyebrow">What the interaction means</p>
+            <h2 id="discourse-meaning">The same label can be realized through different linguistic patterns.</h2>
+            <ul class="conclusion-list">
+              <li>Discourse type was the strongest source of structure in the latent feature space; effectiveness added signal, but not as one invariant continuum.</li>
+              <li>Lead, Evidence, and Concluding Statement segments often showed clearer effectiveness gradients than Position or Claim segments.</li>
+              <li>Some latent dimensions reversed direction across discourse types, contradicting a universal “more is better” interpretation.</li>
+              <li>Length decomposition showed that elaboration explains much of the dominant pattern, while smaller length-robust interactions remain.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="discourse-implication">
+            <p class="eyebrow">Measurement implication</p>
+            <h2 id="discourse-implication">Diagnostic feedback should be conditioned on rhetorical function.</h2>
+            <p>A context-free feature rule can confuse elaboration with effectiveness or treat a linguistic cue as beneficial everywhere. The findings support discourse-aware diagnostics: feedback and automated evaluation should interpret linguistic evidence relative to the segment's role, not as a globally stable effectiveness marker.</p>
+          </section>
+
+          <section aria-labelledby="discourse-boundary">
+            <p class="eyebrow">Evidence boundary</p>
+            <h2 id="discourse-boundary">Latent components are summaries, not direct psychometric constructs.</h2>
+            <p>The component labels are interpretive shorthand for correlated feature patterns. The study demonstrates type-conditioned linguistic structure in PERSUADE 2.0; it does not claim that the same component geometry will reproduce unchanged in every writing corpus or rubric.</p>
+          </section>
+        </article>
+        <aside class="project-aside" aria-labelledby="discourse-facts">
+          <h2 id="discourse-facts">Program at a glance</h2>
+          <dl class="project-facts">
+            <div><dt>Data</dt><dd>PERSUADE 2.0 discourse segments</dd></div>
+            <div><dt>Functions</dt><dd>Seven discourse types</dd></div>
+            <div><dt>Labels</dt><dd>Ineffective, Adequate, Effective</dd></div>
+            <div><dt>Methods</dt><dd>PCA, MANOVA, ANOVA, mixed-effects models</dd></div>
+            <div><dt>Public output</dt><dd>AIME-Con 2026 proceedings</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer section-shell"><span>© 2026 Yi Gui</span><span>Psychometric Data Scientist · Iowa City, Iowa</span></footer>
+  </body>
+</html>
