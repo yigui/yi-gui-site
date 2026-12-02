@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Yi Gui's research program on compact automated essay scoring, representation compression, distillation, and stability-bounded evaluation." />
+    <title>Model Compression &amp; Distillation | Yi Gui</title>
+    <link rel="canonical" href="https://yi-gui.org/research/model-compression/" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Yi Gui" />
+    <meta property="og:title" content="Model Compression &amp; Distillation | Yi Gui" />
+    <meta property="og:description" content="Compact AES can preserve clean agreement, but model comparisons change when robustness and uncertainty are brought into view." />
+    <meta property="og:url" content="https://yi-gui.org/research/model-compression/" />
+    <meta property="og:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yi Gui, Psychometric Data Scientist — defensible automated scoring, measurement design, and responsible AI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "headline": "Beyond Clean Agreement: A Stability-Bounded Evaluation of Compact AES Distillation",
+        "author": { "@type": "Person", "@id": "https://yi-gui.org/#person", "name": "Yi Gui" },
+        "datePublished": "2026-10",
+        "url": "https://aclanthology.org/2026.aimecon-sessions.5/",
+        "mainEntityOfPage": "https://yi-gui.org/research/model-compression/",
+        "pagination": "39-48",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="wordmark" href="../../#top" aria-label="Yi Gui home"><span class="wordmark-mark" aria-hidden="true">YG</span><span>Yi Gui</span></a>
+      <nav aria-label="Primary navigation"><a href="../../#research">Research</a><a href="../../#publications">Publications</a><a href="../../#software">Software</a><a href="../../cv/">CV</a><a href="../../#contact">Contact</a></nav>
+      <a class="header-link" href="mailto:yi_gui@outlook.com">Email</a>
+    </header>
+    <main id="main-content">
+      <section class="project-hero section-shell" aria-labelledby="project-title">
+        <p class="eyebrow">Research program · 2025–2026</p>
+        <h1 id="project-title">Model Compression &amp; Distillation</h1>
+        <p class="project-deck">This line began by asking whether transformer representations could be compressed for efficient essay scoring. It now asks a harder question: whether small clean-performance differences remain meaningful under perturbation, distribution shift, and subgroup uncertainty.</p>
+        <div class="project-meta"><span>Yi Gui</span><span>PERSUADE 2.0</span><span>Compact AES</span></div>
+        <div class="project-actions"><a class="button button-primary" href="https://aclanthology.org/2026.aimecon-sessions.5/" target="_blank" rel="noreferrer">Read the proceedings paper</a><a class="text-link" href="../../#research">Back to research programs</a></div>
+      </section>
+
+      <section class="project-takeaway" aria-labelledby="compression-takeaway">
+        <div class="section-shell project-takeaway-grid">
+          <p class="eyebrow" id="compression-takeaway">Key finding</p>
+          <blockquote>Distillation preserved strong clean scoring agreement, but the apparent winner changed by student family and the margins were smaller than the instability revealed by stress tests.</blockquote>
+        </div>
+      </section>
+
+      <div class="section-shell project-layout">
+        <article class="project-copy">
+          <section aria-labelledby="compression-question">
+            <p class="eyebrow">Research question</p>
+            <h2 id="compression-question">What does a compact scorer preserve—and what does clean agreement leave untested?</h2>
+            <p>The program treats the design of the compressed target as part of the scoring system. Three compact student families learned from PCA-derived, autoencoder-derived, and multi-target teacher representations. The later study then tested whether conclusions from clean held-out data survived broader sources of variability.</p>
+          </section>
+
+          <section aria-labelledby="compression-evidence">
+            <p class="eyebrow">Empirical pattern</p>
+            <h2 id="compression-evidence">Small target differences sat inside larger stability constraints.</h2>
+            <figure class="research-figure">
+              <p class="figure-label">Long-form study · completed target-design matrix</p>
+              <div class="evidence-strip">
+                <div><span>Clean QWK</span><strong>.835–.841</strong><p>Best observed score across the three compact student families.</p></div>
+                <div><span>Winner gap</span><strong>.002–.005</strong><p>Difference between the best and runner-up target within each family.</p></div>
+                <div><span>AE seed range</span><strong>up to .013</strong><p>Within-method stochastic variation could exceed target-method gaps.</p></div>
+              </div>
+              <figcaption>The clean winner was not uniform: Multi 1:1 led for ELECTRA-small, while Single PCA led for DeBERTa-v3-xsmall and MiniLM. All nine planned confidence intervals comparing Multi 1:1 with single-target alternatives crossed zero.</figcaption>
+            </figure>
+          </section>
+
+          <section aria-labelledby="compression-progression">
+            <p class="eyebrow">How the work developed</p>
+            <h2 id="compression-progression">From feasibility to bounded claims.</h2>
+            <div class="contrast-stack">
+              <div class="contrast-row"><strong>AIME Con 2025</strong><span>Established dimensionality compression and distillation as an efficiency route for transformer-based AES.</span></div>
+              <div class="contrast-row contrast-row-emphasis"><strong>AIME 2026</strong><span>Added perturbation, distribution-shift, and subgroup-bootstrap analyses, changing the claim from “which target wins?” to “when is that comparison stable?”</span></div>
+              <div class="contrast-row"><strong>NCME 2026</strong><span>Connected compact representations to access and practical deployment in proceedings and a paper session.</span></div>
+            </div>
+          </section>
+
+          <section aria-labelledby="compression-interpretation">
+            <p class="eyebrow">Interpretation</p>
+            <h2 id="compression-interpretation">Compression preserved performance; it did not manufacture robustness.</h2>
+            <ul class="conclusion-list">
+              <li>Perturbation effects—especially truncation and cropping—dominated the small target-design differences.</li>
+              <li>Out-of-distribution variability remained large, so clean rankings did not automatically travel across conditions.</li>
+              <li>Most subgroup-gap estimates were sampling-sensitive and identify monitoring priorities rather than stable fairness rankings.</li>
+              <li>Compact distillation is best read as cost-efficient preservation within a bounded stability regime.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="compression-boundary">
+            <p class="eyebrow">Evidence boundary</p>
+            <h2 id="compression-boundary">The paper compares designs; it does not declare one universal best target.</h2>
+            <p>The stress analyses use the artifact-complete core matrix of nine runs, while the clean comparison uses 18 completed runs. The evidence supports uncertainty-aware evaluation of compact scorers, not a general claim that one compression target will dominate across data, models, or deployments.</p>
+          </section>
+        </article>
+        <aside class="project-aside" aria-labelledby="compression-facts">
+          <h2 id="compression-facts">Program at a glance</h2>
+          <dl class="project-facts">
+            <div><dt>Data</dt><dd>PERSUADE 2.0 essays</dd></div>
+            <div><dt>Student families</dt><dd>ELECTRA-small, DeBERTa-v3-xsmall, MiniLM</dd></div>
+            <div><dt>Target designs</dt><dd>PCA, autoencoder, and multi-target</dd></div>
+            <div><dt>Evaluation</dt><dd>Clean, perturbation, OOD, and subgroup bootstrap</dd></div>
+            <div><dt>Public output</dt><dd>AIME-Con 2026 proceedings</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer section-shell"><span>© 2026 Yi Gui</span><span>Psychometric Data Scientist · Iowa City, Iowa</span></footer>
+  </body>
+</html>
