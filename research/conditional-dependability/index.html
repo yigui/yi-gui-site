@@ -12,8 +12,31 @@
     <meta property="og:title" content="Nonuniform Dependability Across Response Conditions" />
     <meta property="og:description" content="Aggregate reliability can conceal systematic differences in absolute score dependability." />
     <meta property="og:url" content="https://yi-gui.org/research/conditional-dependability/" />
-    <meta property="og:image" content="https://yi-gui.org/yi-gui-professional-headshot.jpg" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yi Gui, Psychometric Data Scientist — defensible automated scoring, measurement design, and responsible AI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://yi-gui.org/yi-gui-social-card.png" />
+    <meta name="twitter:image:alt" content="Yi Gui, Psychometric Data Scientist — defensible automated scoring, measurement design, and responsible AI" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "@id": "https://arxiv.org/abs/2607.11981#article",
+        "headline": "Evaluating Nonuniform Dependability Across Response Conditions: A Conditional Generalizability Framework Illustrated in Automated Essay Scoring",
+        "author": { "@type": "Person", "@id": "https://yi-gui.org/#person", "name": "Yi Gui", "url": "https://yi-gui.org/" },
+        "datePublished": "2026-07-13",
+        "identifier": "arXiv:2607.11981",
+        "url": "https://arxiv.org/abs/2607.11981",
+        "sameAs": "https://doi.org/10.48550/arXiv.2607.11981",
+        "mainEntityOfPage": "https://yi-gui.org/research/conditional-dependability/",
+        "image": "https://yi-gui.org/yi-gui-social-card.png",
+        "isAccessibleForFree": true,
+        "publisher": { "@type": "Organization", "name": "arXiv" }
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet" />
@@ -59,21 +82,64 @@
             <h2 id="figure-title">Higher entropy raised the design burden.</h2>
             <figure class="research-figure">
               <p class="figure-label">Primary equal-variance partition · empirical 6 × 4 configuration sweep</p>
-              <div class="chart-panels" role="img" aria-label="Across entropy strata one, two, and three, phi coefficients were point 88, point 87, and point 84, while the minimum crossed conditions needed to reach phi point 80 were 12, 12, and 16">
-                <div class="chart-panel">
-                  <h3>Absolute dependability (Φ)</h3>
-                  <div class="bar-row"><span>Stratum 1</span><span class="bar-track"><span class="bar-fill" style="width:88%"></span></span><span class="bar-value">.88</span></div>
-                  <div class="bar-row"><span>Stratum 2</span><span class="bar-track"><span class="bar-fill" style="width:87%"></span></span><span class="bar-value">.87</span></div>
-                  <div class="bar-row"><span>Stratum 3</span><span class="bar-track"><span class="bar-fill" style="width:84%"></span></span><span class="bar-value">.84</span></div>
-                </div>
-                <div class="chart-panel">
-                  <h3>Minimum conditions for Φ ≥ .80</h3>
-                  <div class="bar-row"><span>Stratum 1</span><span class="bar-track"><span class="bar-fill" style="width:75%"></span></span><span class="bar-value">12</span></div>
-                  <div class="bar-row"><span>Stratum 2</span><span class="bar-track"><span class="bar-fill" style="width:75%"></span></span><span class="bar-value">12</span></div>
-                  <div class="bar-row"><span>Stratum 3</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-value">16</span></div>
-                </div>
+              <div class="dependability-chart">
+                <svg class="gradient-desktop" viewBox="0 0 760 430" role="img" aria-labelledby="gradient-title gradient-desc">
+                  <title id="gradient-title">Absolute dependability decreases across entropy strata</title>
+                  <desc id="gradient-desc">Phi is point 88 in stratum one, point 87 in stratum two, and point 84 in stratum three. All values remain above the point 80 decision threshold.</desc>
+                  <text x="74" y="34" class="chart-title">Absolute dependability (Φ)</text>
+                  <line x1="94" y1="70" x2="94" y2="336" class="chart-axis" />
+                  <line x1="94" y1="336" x2="704" y2="336" class="chart-axis" />
+                  <line x1="94" y1="80" x2="704" y2="80" class="chart-grid" />
+                  <line x1="94" y1="200" x2="704" y2="200" class="chart-grid" />
+                  <line x1="94" y1="320" x2="704" y2="320" class="chart-threshold" />
+                  <text x="74" y="86" class="chart-tick" text-anchor="end">.90</text>
+                  <text x="74" y="206" class="chart-tick" text-anchor="end">.85</text>
+                  <text x="74" y="326" class="chart-tick" text-anchor="end">.80</text>
+                  <text x="694" y="310" class="chart-threshold-label" text-anchor="end">decision threshold Φ = .80</text>
+                  <path d="M180 128 L398 152 L616 224" class="chart-line" />
+                  <circle cx="180" cy="128" r="12" class="chart-point" />
+                  <circle cx="398" cy="152" r="12" class="chart-point" />
+                  <circle cx="616" cy="224" r="12" class="chart-point chart-point-high" />
+                  <text x="180" y="105" class="chart-value" text-anchor="middle">.88</text>
+                  <text x="398" y="129" class="chart-value" text-anchor="middle">.87</text>
+                  <text x="616" y="201" class="chart-value" text-anchor="middle">.84</text>
+                  <text x="180" y="370" class="chart-category" text-anchor="middle">Stratum 1</text>
+                  <text x="398" y="370" class="chart-category" text-anchor="middle">Stratum 2</text>
+                  <text x="616" y="370" class="chart-category" text-anchor="middle">Stratum 3</text>
+                  <text x="398" y="412" class="chart-axis-label" text-anchor="middle">Increasing response-entropy stratum</text>
+                </svg>
+                <svg class="gradient-mobile" viewBox="0 0 320 350" role="img" aria-labelledby="gradient-mobile-title gradient-mobile-desc">
+                  <title id="gradient-mobile-title">Absolute dependability decreases across entropy strata</title>
+                  <desc id="gradient-mobile-desc">Phi is point 88 in stratum one, point 87 in stratum two, and point 84 in stratum three. All values remain above the point 80 decision threshold.</desc>
+                  <text x="18" y="24" class="chart-title">Absolute dependability (Φ)</text>
+                  <line x1="46" y1="42" x2="46" y2="252" class="chart-axis" />
+                  <line x1="46" y1="252" x2="306" y2="252" class="chart-axis" />
+                  <line x1="46" y1="46" x2="306" y2="46" class="chart-grid" />
+                  <line x1="46" y1="139" x2="306" y2="139" class="chart-grid" />
+                  <line x1="46" y1="232" x2="306" y2="232" class="chart-threshold" />
+                  <text x="38" y="51" class="chart-tick" text-anchor="end">.90</text>
+                  <text x="38" y="144" class="chart-tick" text-anchor="end">.85</text>
+                  <text x="38" y="237" class="chart-tick" text-anchor="end">.80</text>
+                  <path d="M88 83 L176 102 L264 158" class="chart-line" />
+                  <circle cx="88" cy="83" r="9" class="chart-point" />
+                  <circle cx="176" cy="102" r="9" class="chart-point" />
+                  <circle cx="264" cy="158" r="9" class="chart-point chart-point-high" />
+                  <text x="88" y="66" class="chart-value" text-anchor="middle">.88</text>
+                  <text x="176" y="85" class="chart-value" text-anchor="middle">.87</text>
+                  <text x="264" y="141" class="chart-value" text-anchor="middle">.84</text>
+                  <text x="88" y="276" class="chart-category" text-anchor="middle">Stratum 1</text>
+                  <text x="176" y="276" class="chart-category" text-anchor="middle">Stratum 2</text>
+                  <text x="264" y="276" class="chart-category" text-anchor="middle">Stratum 3</text>
+                  <text x="176" y="308" class="chart-axis-label" text-anchor="middle">Increasing response entropy</text>
+                  <text x="176" y="334" class="chart-threshold-label" text-anchor="middle">dashed line: Φ = .80 threshold</text>
+                </svg>
               </div>
-              <figcaption>Values reported in the preprint’s primary equal-variance analysis. The condition counts are empirical minima within the realized 6-by-4 crossed pool, not universal requirements.</figcaption>
+              <div class="design-burden" aria-label="Minimum crossed conditions needed to reach phi point 80">
+                <p><span>Stratum 1</span><strong>12</strong><small>minimum crossed conditions</small></p>
+                <p><span>Stratum 2</span><strong>12</strong><small>minimum crossed conditions</small></p>
+                <p><span>Stratum 3</span><strong>16</strong><small>minimum crossed conditions</small></p>
+              </div>
+              <figcaption>Observed values from the preprint's primary equal-variance analysis. The y-axis is intentionally focused on Φ = .80–.90 to show the empirical gradient; the threshold and condition counts are design-specific results from the realized 6-by-4 crossed pool, not universal requirements.</figcaption>
             </figure>
           </section>
 
